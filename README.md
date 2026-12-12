@@ -9,10 +9,12 @@ After setting a keybind, you can press it to swap your hand with the inventory s
 This is the first thing I ever coded in my life by myself, so don't expect this code to be good, just expect Imaginary Frogs. (side note theres a just maybe a litle too many keys)
 ## Download
 As of right now, this mod only supports Minecraft 26.2, you can download it from https://github.com/bajonic/InventoryItemSwapper/releases
-## Setup
+## README changes
+IntelliJ used a template which generated a readme, leaving some generic stuff here.
+## Compiling-Setup
 
 For setup instructions, please see the [Fabric Documentation page](https://docs.fabricmc.net/develop/getting-started/creating-a-project#setting-up) related to the IDE that you are using.
 
 ## License
 
-This template is available under the CC0 license. Feel free to learn from it and incorporate it in your own projects.
+This project is available under the CC0 license.
