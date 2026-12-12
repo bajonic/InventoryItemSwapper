@@ -1,0 +1,16 @@
+# Inventory Item Swapper
+Swap without problems!
+## Usage
+After installing the Fabric Mod, go to Settings -> Control -> Keybinds then scroll to the bottom. There you should see a list of Rows and Slots. \
+After setting a keybind, you can press it to swap your hand with the inventory slot.
+## Note
+This is the first thing I ever coded in my life by myself, so don't expect this code to be good, just expect Imaginary Frogs. (side note theres a just maybe a litle too many keys)
+## Download
+As of right now, this mod only supports Minecraft 26.2, you can download it from https://github.com/bajonic/InventoryItemSwapper/releases
+## Setup
+
+For setup instructions, please see the [Fabric Documentation page](https://docs.fabricmc.net/develop/getting-started/creating-a-project#setting-up) related to the IDE that you are using.
+
+## License
+
+This template is available under the CC0 license. Feel free to learn from it and incorporate it in your own projects.

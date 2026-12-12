@@ -1,0 +1,41 @@
+{
+	"schemaVersion": 1,
+	"id": "inventory_item_swapper",
+	"version": "${version}",
+	"name": "inventory item swapper",
+	"description": "The inventory item swapper is a mod that lets you pick an item of your choice to switch places with a different item in your hotbar without opening your inventory ",
+	"authors": [
+		"bajonic"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "All-Rights-Reserved",
+	"icon": "assets/inventory_item_swapper/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"org.bajonic.iis.InventoryItemSwapper"
+		],
+		"client": [
+			"org.bajonic.iis.client.InventoryItemSwapperClient"
+		],
+		"fabric-datagen": [
+			"org.bajonic.iis.client.datagen"
+		]
+	},
+	"mixins": [
+		"inventory_item_swapper.mixins.json",
+		{
+			"config": "inventory_item_swapper.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
