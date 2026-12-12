@@ -1,5 +1,7 @@
 # Inventory Item Swapper
 Swap without problems!
+<img width="1472" height="654" alt="image" src="https://github.com/user-attachments/assets/4c7e7102-b01d-4c75-ba23-aa08d0d8f620" />
+
 ## Usage
 After installing the Fabric Mod, go to Settings -> Control -> Keybinds then scroll to the bottom. There you should see a list of Rows and Slots. \
 After setting a keybind, you can press it to swap your hand with the inventory slot.
