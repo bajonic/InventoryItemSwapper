@@ -18,6 +18,7 @@ public class InventoryItemSwapperClient implements ClientModInitializer {
 	private static KeyMapping keyBinding4;
 	private static KeyMapping keyBinding5;
 	private static KeyMapping keyBinding6;
+	private static KeyMapping keyBinding7;
 	private static KeyMapping keyBinding8;
 	private static KeyMapping keyBinding9;
 	private static KeyMapping keyBinding10;
